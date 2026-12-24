@@ -78,6 +78,14 @@ public class DurgeshRaj {
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
+### 🧠 AI Technologies
+
+![GenAI Fundamentals](https://img.shields.io/badge/GenAI%20Fundamentals-6D28D9?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-0F766E?style=for-the-badge)
+![AI/ML Fundamentals](https://img.shields.io/badge/AI%2FML%20Fundamentals-D97706?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
+
 ### 🎨 Frontend
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
