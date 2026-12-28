@@ -6,8 +6,9 @@
 <!-- Typing SVG Animation -->
 
 <br/>
-
 <!-- Social Badges -->
+<h1> Connect me !! </h1>
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/durges-raj914/)
 [![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=58a6ff)](https://github.com/durgeshraj01)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:durgeshraj9104@gmail.com)
@@ -53,7 +54,7 @@ I am actively preparing for software engineering placements and am open to full-
 
 ### ⚙️ Backend & APIs
 ![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 
 ### 🗄️ Databases
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -63,7 +64,10 @@ I am actively preparing for software engineering placements and am open to full-
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
+![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white)
+![MongoDB Compass](https://img.shields.io/badge/MongoDB%20Compass-13AA52?style=for-the-badge&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
 
 
 
@@ -89,53 +93,26 @@ I am actively preparing for software engineering placements and am open to full-
 </div>
 
 ---
-## Coding Profiles
+## 💻Coding Profiles
+<div align="center">
+  
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/durgeshraj/)
 [![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/profile/durgeshrsgrd)
 [![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/durgeshraj9104)
 
 </div>
 
---
 
-
----
-
-## ⚡ Fun Facts
-
-```
-🔁  I debug by talking to rubber ducks — it works 90% of the time.
-☕  My code compiles faster with coffee. It's a statistical fact.
-🕹️  I treat LeetCode like a daily workout — skip a day, lose the streak.
-🌿  I built an app to save the planet. It also crashes sometimes. Ironic.
-📖  "First, solve the problem. Then, write the code." — John Johnson
-🏕️  Scout by training, coder by passion, engineer by destiny.
-```
-
----
-
-## 📬 Let's Connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/durges-raj914/)
-[![GitHub](https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/durgeshraj01)
-[![Email](https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:durgeshraj9104@gmail.com)
-
-<br/>
 
 > 💬 *"I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision."*
 
-</div>
 
----
 
-<div align="center">
-
+<div align="center">  
 <!-- Visitor Counter -->
-![Visitor Count](https://profile-counter.glitch.me/durgeshraj01/count.svg)
 
-<br/>
+![Profile Views](https://komarev.com/ghpvc/?username=durgeshraj01&label=Profile%20views&color=0e75b6&style=for-the-badge)
+</div>
 
 <!-- Footer Wave -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:16213e,50:1a1a2e,100:0d1117&height=120&section=footer&animation=fadeIn" />
