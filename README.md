@@ -22,11 +22,12 @@
 
 ## 🧑‍💻 About Me — Written in Java
 
-I am **Durgesh Raj**, a final-year B.Tech Computer Science and Engineering student at **Lovely Professional University (LPU)**, Punjab, India. I am naturally curious about emerging technologies, modern frameworks, and evolving engineering stacks across the software ecosystem, and I focus on translating core computer science fundamentals into practical, maintainable applications. Currently, I am working across the full-stack domain while actively exploring applied AI technologies, including GenAI fundamentals, RAG, and LangChain/LangGraph workflows. 
+ **Final-Year Computer Science Engineering Student | Tech Enthusiast | Lifelong Learner**
 
-I prioritize hands-on learning over passive theory by testing APIs, data models, and architecture decisions directly in code, and through this iterative process I have built several end-to-end projects spanning web platforms, backend services, and AI-assisted tooling. I value clean structure, clear documentation, and thoughtful trade-offs so other engineers can read and run my work easily.
-
-I am actively preparing for software engineering placements and am open to full-time roles and internships in backend, full-stack, or applied AI development.
+Passionate about exploring emerging technologies, learning new skills, and experimenting with innovative tools.  
+I believe in taking **100% ownership and responsibility** for my work, with a strong commitment to continuous improvement.  
+Always curious, eager to solve problems, and excited to turn ideas into impactful solutions.  
+Open to connecting with fellow developers, exchanging ideas, collaborating, and growing together in the tech community. 
 
 ---
 
